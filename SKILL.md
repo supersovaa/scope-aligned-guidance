@@ -7,6 +7,14 @@ description: Use when writing, organizing, or reviewing repository instructions,
 
 When a task or directory needs a rule, connect its entry point to the canonical definition. Apply this when creating, moving, splitting, routing, or reviewing guidance in `AGENTS.md`, task skills, and directory-local `SKILL.md` files.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| スキル管理 | スキルの呼び出し経路を整備する |
+| 文書の作成・改訂 | リポジトリ内の作業指示を配置する |
+| レビュー | スキルの呼び出し経路を点検する |
+
 ## Core rule
 
 Make the guidance needed for each work type directly accessible from its entry point.
